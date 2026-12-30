@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_book"
+    },
+    "title": "One Giant Leap",
+    "description": "Acquire Bound III",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "bound:visible/bound",
+  "criteria": {
+    "book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:enchanted_book"
+            ],
+            "stored_enchantments": [
+              {
+                "enchantment": "bound:bound",
+                "levels": {
+                  "min": 3
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_boots",
+              "minecraft:diamond_boots",
+              "minecraft:leather_boots",
+              "minecraft:golden_boots",
+              "minecraft:netherite_boots",
+              "minecraft:chainmail_boots"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "bound:bound",
+                "levels": {
+                  "min": 3
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "book",
+      "boots"
+    ]
+  ]
+}
